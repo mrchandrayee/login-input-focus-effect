@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0e12">
+  <title>Login Input Focus Effect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <section class="login-card" aria-labelledby="login-title">
+      <h1 id="login-title">Login</h1>
+      <form id="login-form">
+        <div class="input-group">
+          <input id="username" name="username" type="text" placeholder=" " autocomplete="username" required>
+          <label for="username">Username</label>
+        </div>
+        <div class="input-group">
+          <input id="password" name="password" type="password" placeholder=" " autocomplete="current-password" required>
+          <label for="password">Password</label>
+        </div>
+        <button type="submit">Login</button>
+        <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
